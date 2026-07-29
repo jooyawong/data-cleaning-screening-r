@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use SEMReadyR, please cite the software."
+title: "Data Cleaning and Screening in R: SEMReadyR Open-Source Core"
+type: software
+authors:
+  - family-names: "jooyawong"
+    orcid: "https://orcid.org/0009-0008-1275-2935"
+version: "1.0.0"
+date-released: "2026-07-29"
+license: MIT
+repository-code: "https://github.com/jooyawong/data-cleaning-screening-r"
+keywords:
+  - data cleaning
+  - data screening
+  - questionnaire data
+  - missing data
+  - outlier detection
+  - response quality
+  - survey research
+  - reliability
+  - reproducible research

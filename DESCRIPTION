@@ -1,0 +1,25 @@
+Package: SEMReadyR
+Type: Package
+Title: Data Cleaning and Screening for Survey Research
+Version: 1.0.0
+Authors@R: person("jooyawong", role = c("aut", "cre"),
+    comment = c(ORCID = "0009-0008-1275-2935"))
+Description: Provides an open-source R workflow for data cleaning and screening
+    of questionnaire and survey data. It imports data, applies configurable
+    reverse scoring and value-range checks, detects duplicates, missingness,
+    and response-quality concerns, calculates scale scores and reliability
+    diagnostics, evaluates outliers and distributions, and exports an auditable
+    checklist, decision log, screened data, and HTML report. This public edition
+    does not estimate confirmatory factor analysis or structural equation
+    models.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    haven,
+    readxl,
+    zip
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2

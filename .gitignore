@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+outputs/
+outputs_*/
+temp/
+tmp/
+rsconnect/
+.env
+*.log
+.DS_Store
+Thumbs.db
