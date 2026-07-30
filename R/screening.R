@@ -8,7 +8,7 @@ semready_check_coding <- function(data, config) {
   duplicate_cases <- data.frame(
     case_id = ids[duplicate_rows],
     row_number = which(duplicate_rows),
-    duplicate_full_row = TRUE,
+    duplicate_full_row = rep(TRUE, sum(duplicate_rows)),
     stringsAsFactors = FALSE
   )
 
@@ -18,7 +18,7 @@ semready_check_coding <- function(data, config) {
     duplicate_ids <- data.frame(
       case_id = as.character(data[[id_var]][flag]),
       row_number = which(flag),
-      duplicate_id = TRUE,
+      duplicate_id = rep(TRUE, sum(flag)),
       stringsAsFactors = FALSE
     )
   }
