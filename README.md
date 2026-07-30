@@ -5,6 +5,8 @@
 SEMReadyR is an open-source R workflow for cleaning and screening questionnaire
 and survey data before advanced statistical modelling.
 
+**[Launch the live Shiny app](https://jooyawong.shinyapps.io/semreadyr/)**
+
 It supports transparent, reproducible preparation of survey data through:
 
 - data import and configuration
@@ -37,26 +39,38 @@ judgment. CFA, SEM, higher-order measurement models, mediation, moderation,
 path estimation, and automatic model modification are outside the scope of
 this release.
 
+## Live Demo
+
+[Launch the live SEMReadyR Shiny app](https://jooyawong.shinyapps.io/semreadyr/).
+
+This is the public online demonstration of SEMReadyR. Use only simulated or
+de-identified data. Do not upload personally identifiable information,
+confidential data, or sensitive unpublished data.
+
 ## Quick start
 
+From a fresh clone, run the self-contained synthetic example:
+
 ```r
-r_files <- list.files("R", pattern = "\\.R$", full.names = TRUE)
-invisible(lapply(r_files, source))
+source("run_example.R")
+```
+
+The script generates synthetic inputs in a temporary directory and writes the
+screening results to `outputs/quick-start/`.
+
+To load the core functions for your own data:
+
+```r
+source("semreadyr-core.R")
 
 results <- semready_run(
-  data_path = "inst/example/example_data.csv",
-  config_path = "inst/example/config",
+  data_path = "path/to/your_data.csv",
+  config_path = "path/to/your_config_directory",
   output_dir = "outputs"
 )
 
 results$checklist
 browseURL(results$report_path)
-```
-
-You may also run:
-
-```r
-source("run_example.R")
 ```
 
 ## Configuration files
@@ -92,9 +106,8 @@ install.packages(c("readxl", "haven", "zip"))
 ## Repository contents
 
 - `R/`: source functions
-- `inst/example/`: synthetic example data and configuration
-- `tests/`: basic tests
-- `run_example.R`: one-command example
+- `semreadyr-core.R`: ordered loader for the source functions
+- `run_example.R`: self-contained synthetic example
 - `CITATION.cff`: citation metadata
 - `LICENSE`: MIT License
 
